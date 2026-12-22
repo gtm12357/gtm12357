@@ -34,6 +34,8 @@ Research in progress: *When AI Meets Reality: Evidence-Gated Capability Amplific
 | [kaggle-histopathology-cancer-detection](https://github.com/gtm12357/kaggle-histopathology-cancer-detection) | Transfer learning for metastatic tissue detection: ResNet50, ResNet18 and VGG19 compared across three loss functions (PyTorch, 2019) |
 | [IBM_DS_Capstone](https://github.com/gtm12357/IBM_DS_Capstone) | Neighborhood recommender: web scraping, geocoding, venue data and K-Means clustering (IBM Data Science capstone, 2019) |
 
+First open-source contribution: Windows support for FHIR data loading in [Cardea](https://github.com/MLBazaar/Cardea), the MIT Data to AI Lab's open-source AutoML library for healthcare ([PR #96](https://github.com/MLBazaar/Cardea/pull/96), merged 2021).
+
 Most of my product and client work is private. Walk-throughs are available on request.
 
 ### Background
