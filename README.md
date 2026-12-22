@@ -28,10 +28,10 @@ Research in progress: *When AI Meets Reality: Evidence-Gated Capability Amplific
 
 | Project | What it shows |
 |---|---|
-| [image-upscaler](https://github.com/gtm12357/image-upscaler) | Local GPU image upscaling app: faithful super-resolution models, tiled inference with progress and cancel, colour-profile aware (Python / FastAPI / PyTorch) |
 | [stel-rpm-ingestion-api](https://github.com/gtm12357/stel-rpm-ingestion-api) | Remote patient monitoring ingestion: an authenticated push webhook for 10 device measurement types, validated and tested (Node / Express / Jest) |
 | [open-knowledge-format](https://github.com/gtm12357/open-knowledge-format/tree/okf-24-undecidable-staleness) | Reference-agent fix that reports an unreadable `stale_after` as undecidable, never as fresh. [OKF v0.3](https://github.com/open-knowledge-format/open-knowledge-format/blob/main/SPEC.md) now requires the same behavior |
 | [kaggle-histopathology-cancer-detection](https://github.com/gtm12357/kaggle-histopathology-cancer-detection) | Transfer learning for metastatic tissue detection: ResNet50, ResNet18 and VGG19 compared across three loss functions (PyTorch, 2019) |
+| [image-upscaler](https://github.com/gtm12357/image-upscaler) | Local GPU image upscaling app: faithful super-resolution models, tiled inference with progress and cancel, colour-profile aware (Python / FastAPI / PyTorch) |
 | [IBM_DS_Capstone](https://github.com/gtm12357/IBM_DS_Capstone) | Neighborhood recommender: web scraping, geocoding, venue data and K-Means clustering (IBM Data Science capstone, 2019) |
 
 First open-source contribution: Windows support for FHIR data loading in [Cardea](https://github.com/MLBazaar/Cardea), the MIT Data to AI Lab's open-source AutoML library for healthcare ([PR #96](https://github.com/MLBazaar/Cardea/pull/96), merged 2021).
