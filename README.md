@@ -1,6 +1,6 @@
 # Gennaro T. Maida, MS
 
-**Healthcare technology executive and hands-on AI architect.** Founder & CEO of [DeNovo Innovations Group](https://denovoinnovationsgroup.com). I lead fractionally as CTO / Chief AI Officer and build the systems myself: governed AI for regulated healthcare, from architecture through deployment.
+**Healthcare technology executive and applied AI architect.** I lead technology and product work for healthcare and MedTech companies, fractionally or in an executive role, and I build the systems myself: governed AI for regulated healthcare, from architecture through deployment. My independent practice is [DeNovo Innovations Group](https://denovoinnovationsgroup.com).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-gennaro--maida-0A66C2)](https://linkedin.com/in/gennaro-maida)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--3065--2550-A6CE39)](https://orcid.org/0009-0000-3065-2550)
